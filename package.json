@@ -1,7 +1,7 @@
 {
-  "name": "opencode-plugin-nice-bookend",
+  "name": "opencode-kiro-prompt-override",
   "version": "0.1.0",
-  "description": "OpenCode v2 plugin that bookends OpenCode instructions on relay *-nice models while leaving safety guardrails intact",
+  "description": "OpenCode v2 plugin that overrides Kiro CLI wrapper-prompt interference on relay *-nice models while leaving safety guardrails intact",
   "type": "module",
   "main": "./index.ts",
   "exports": {
@@ -12,14 +12,16 @@
   "keywords": [
     "opencode",
     "opencode-plugin",
-    "prompt-bookending",
+    "kiro",
+    "kiro-cli",
+    "prompt-override",
     "llm-relay",
     "anthropic",
     "openai-compatible"
   ],
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/seszele64/opencode-plugin-nice-bookend.git"
+    "url": "git+https://github.com/seszele64/opencode-kiro-prompt-override.git"
   },
   "scripts": {
     "test": "bun test test",

@@ -1,5 +1,5 @@
 /**
- * nice-bookend
+ * kiro-prompt-override
  *
  * Anchors OpenCode's persona, scope and tool contract on models whose model ID
  * ends in `-nice` (e.g. `claude-haiku-5-5-nice` on novaRouter). Those endpoints
@@ -54,7 +54,7 @@ import type { SessionContext } from "@opencode/plugin/promise/session"
 import { appendFileSync, mkdirSync, statSync, truncateSync } from "node:fs"
 import { dirname } from "node:path"
 
-const PREFIX = "[nice-bookend]"
+const PREFIX = "[kiro-prompt-override]"
 const MAX_LOG_BYTES = 512 * 1024
 
 export const DEFAULT_SYSTEM_NOTE = [
@@ -223,7 +223,7 @@ function resolveTextOption(value: unknown, fallback: string): string {
 }
 
 export default Plugin.define({
-  id: "nice-bookend",
+  id: "kiro-prompt-override",
   async setup(ctx) {
     const raw = (ctx.options ?? {}) as Options
     const enabled = typeof raw.enabled === "boolean" ? raw.enabled : DEFAULTS.enabled

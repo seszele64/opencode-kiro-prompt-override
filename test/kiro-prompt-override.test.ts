@@ -176,12 +176,12 @@ function fakeContext(modelID: string, providerID = "novarouter") {
 
 describe("plugin setup / hook wiring", () => {
   test("default export exposes id and setup", () => {
-    expect(plugin.id).toBe("nice-bookend")
+    expect(plugin.id).toBe("kiro-prompt-override")
     expect(typeof plugin.setup).toBe("function")
   })
 
   test("defaults to novarouter + *-nice and writes optional log file", async () => {
-    const dir = mkdtempSync(join(tmpdir(), "nice-bookend-test-"))
+    const dir = mkdtempSync(join(tmpdir(), "kiro-prompt-override-test-"))
     try {
       const logFile = join(dir, "nested", "nb.log")
       const { ctx, hooks, disposed } = makeMockCtx({ logFile })
